@@ -88,6 +88,43 @@
      { empresa, ciudad, producto, sitio, telefono, telefono2, nota, fuente } ] } */
 const LOTES = [
   {
+    lote: 2, fecha: "26/12/2026",
+    descartadas: [
+      { empresa: "Vidfruit (maquiladealimentos.com.co)", motivo: "Ya excluida en el lote 1." },
+      { empresa: "Carnes Rikatas", motivo: "Carnicería/retail en Medellín; no es fabricante mediano." },
+      { empresa: "Neust (Juan Neustadtel)", motivo: "Maquinaria y empaque, no alimentos." },
+      { empresa: "Contegral", motivo: "Balanceados = alimento para animales." },
+      { empresa: "Empaquetados El Trece", motivo: "Empaque, no fabricante de alimentos." },
+      { empresa: "Lácteos El Galán", motivo: "Dirección = bodega en Multicentro Caribe; posible distribuidor." },
+      { empresa: "Cosmolac", motivo: "Se declara «la pulverizadora de leche más grande de Colombia»: posible tamaño grande." },
+      { empresa: "Surtiarepas del Norte", motivo: "Muy pequeño: solo punto de venta y WhatsApp." },
+      { empresa: "Fricar S.A.", motivo: "No publica teléfono principal en su sitio (solo línea de transparencia)." },
+      { empresa: "Salsas Aderezos", motivo: "Formulario sin teléfono publicado." }
+    ],
+    empresas: [
+      { empresa: "Del Campo S.A.S. (Snacks de Colombia)", ciudad: "Cota, Cundinamarca", producto: "Snacks de plátano/papa", sitio: "https://delcamposas.com/", telefono: "+57 (310) 717 1168", telefono2: "(312) 836 9996 (comercial)", nota: "+120 colaboradores, +6K m² de planta, 1.5M paquetes/mes: alto fit.", fuente: "https://delcamposas.com/contacto/" },
+      { empresa: "Pasabocas Krumerchips S.A.S. (Krumer Chips)", ciudad: "Soacha, Cundinamarca", producto: "Pasabocas y snacks", sitio: "https://krumerchips.com/", telefono: "901 1064", telefono2: "310 229 0926 / WP 320 445 4977", nota: "18 años produciendo, líneas de producción propias.", fuente: "https://krumerchips.com/inicio/" },
+      { empresa: "CuatroCielos S.A.S.", ciudad: "Armenia, Quindío", producto: "Snacks de plátano", sitio: "https://cuatrocielos.com.co/", telefono: "+57 311 422 0462", telefono2: "", nota: "Planta propia con selección de fruto (km 2 vía Armenia–Tebaida).", fuente: "https://cuatrocielos.com.co/contacto/" },
+      { empresa: "Grupo Suplacol", ciudad: "Sabaneta, Antioquia", producto: "Alimentos en polvo y funcionales, maquila", sitio: "https://suplacol.com/", telefono: "+57 318 542 0904", telefono2: "", nota: "«Fabrica, maquila y homologa»; +11 registros INVIMA: maquila = mejor fit.", fuente: "https://suplacol.com/contactenos/" },
+      { empresa: "Mandala Foods S.A.S.", ciudad: "Funza, Cundinamarca", producto: "Maquila de alimentos funcionales", sitio: "https://mandala-foods.com/", telefono: "+57 316 874 3562", telefono2: "+57 312 446 8656", nota: "«Fábrica de los emprendedores»; planta Autopista Medellín Km 7, Celta Trade Park, Bodega 115.", fuente: "https://mandala-foods.com/contact/" },
+      { empresa: "Alimentos del Valle S.A.S. (Alival)", ciudad: "Cali (logística Yumbo y Pereira)", producto: "Jugos, bebidas y maquila de alimentos", sitio: "https://alival.com.co/", telefono: "+57 602 887 0404 (Cali)", telefono2: "+606 336 6877 (Pereira)", nota: "Página de maquila activa; planta y desarrollo de producto.", fuente: "https://alival.com.co/" },
+      { empresa: "Quick and Tasty S.A.S. (Qyt / Mr Quick)", ciudad: "Km 12 vía Cali–Candelaria (Valle)", producto: "Lácteos, apanados, UHT, panadería; maquila", sitio: "https://qyt.com.co/", telefono: "+57 315 1676351 (WhatsApp)", telefono2: "servicioalcliente@qyt.com.co", nota: "«Moderna planta industrial», +20 años; ofrece maquila explícita.", fuente: "https://qyt.com.co/quienes-somos/" },
+      { empresa: "Industrias Alimenticias Perman S.A.S. (Pan Perman)", ciudad: "Medellín", producto: "Panadería industrial (tajados, prehornados)", sitio: "https://panperman.com/", telefono: "311 746 5598", telefono2: "(604) 285 7766 oficinas", nota: "Planta en Medellín (Cll 10 sur 50FF-70); línea institucional B2B.", fuente: "https://panperman.com/contacto/" },
+      { empresa: "Productos Sanín", ciudad: "Yumbo, Valle del Cauca", producto: "Panadería industrial (tajados, especialidades)", sitio: "https://productossanin.com/", telefono: "(602) 669 9292", telefono2: "318 285 1525", nota: "Sede/planta Cra. 12 #14a-140; venta institucional y distribuidores.", fuente: "https://productossanin.com" },
+      { empresa: "Grupo Industrial Romero S.A.S. (NatuCampo)", ciudad: "Cúcuta", producto: "Condimentos, especias y salsas", sitio: "https://natucampo.com/", telefono: "+57 314 509 2270", telefono2: "", nota: "Planta en Zona Industrial (Av. 6 #8N 45); marca propia en expansión.", fuente: "https://natucampo.com/conocenos/" },
+      { empresa: "Productos El Tomatico S.A.S. (El Tomatico, Lido Chef)", ciudad: "Bogotá", producto: "Salsas y aderezos", sitio: "https://eltomatico.com.co/", telefono: "PBX (601) 630 23 10", telefono2: "", nota: "Fundada 1996, 3 marcas, producción propia.", fuente: "https://eltomatico.com.co/nosotros/" },
+      { empresa: "Suramericana de Frutas S.A.S. (Del Frutas)", ciudad: "Bogotá", producto: "Salsas, aderezos, conservas", sitio: "https://delfrutas.com.co/", telefono: "310 779 2000", telefono2: "", nota: "32 años, procesamiento propio (Cll 79 #56-20).", fuente: "https://delfrutas.com.co/contacto/" },
+      { empresa: "Industria Alimenticia San Juan", ciudad: "Bogotá (Planta Claret)", producto: "Carnes frías y embutidos", sitio: "https://industriaalimenticiasanjuan.com/", telefono: "601 760 5767", telefono2: "601 279 8416 / WP 311 847 1193", nota: "+40 años, 2 sedes con planta en Bogotá, flota propia.", fuente: "https://industriaalimenticiasanjuan.com" },
+      { empresa: "Comestibles Dan", ciudad: "Itagüí, Antioquia", producto: "Productos cárnicos", sitio: "https://comestiblesdan.com/", telefono: "(604) 444 3031", telefono2: "311 639 4568", nota: "Planta en Itagüí (Cra. 41 #46-81). Alerta: línea ética ligada a grupogen.com.co.", fuente: "https://comestiblesdan.com" },
+      { empresa: "Familia Azteca", ciudad: "Itagüí, Antioquia", producto: "Tortillas y productos de maíz", sitio: "https://azteca.com.co/", telefono: "(604) 377 33 05 ext. 135", telefono2: "", nota: "Oficina principal y producción en Itagüí (Cra. 45A #67B-83); líneas hogar y food service.", fuente: "https://azteca.com.co" },
+      { empresa: "Colombiana de Arepas y Alimentos (Coarali)", ciudad: "Bogotá", producto: "Arepas, empanadas, chorizos, masa de maíz", sitio: "https://coarali.com/", telefono: "PBX 7433433", telefono2: "4131850", nota: "«Fabricamos, comercializamos y distribuimos» a negocios mayoristas/minoristas.", fuente: "https://coarali.com" },
+      { empresa: "El Carriel", ciudad: "Bogotá", producto: "Arepas y congelados", sitio: "https://elcarriel.com.co/", telefono: "(601) 224 2181", telefono2: "", nota: "Declara «dos de nuestras plantas» (transversal 73A #82-19).", fuente: "https://elcarriel.com.co" },
+      { empresa: "Lácteos CampoReal S.A.S.", ciudad: "Planta Sotaquirá Km 17 vía Paipa, Tunja (Boyacá)", producto: "Lácteos", sitio: "https://camporeal.co/", telefono: "WhatsApp 316 693 2314", telefono2: "contactenos@camporeal.co", nota: "Planta propia declarada en el sitio.", fuente: "https://camporeal.co" },
+      { empresa: "Lácteos La Esmeralda S.A.S.", ciudad: "Madrid, Cundinamarca (vía Fontibón–Facatativá)", producto: "Leche UHT y procesamiento para terceros", sitio: "https://lacteoslaesmeralda.com/", telefono: "(57) 311 211 6499", telefono2: "", nota: "Planta UHT con «servicio de procesamiento con la marca del cliente» (maquila láctea).", fuente: "https://lacteoslaesmeralda.com/quienes-somos/" },
+      { empresa: "Nutreo", ciudad: "Rionegro, Antioquia", producto: "Ingredientes funcionales y premezclas", sitio: "https://nutreo.co/", telefono: "+604 604 1500", telefono2: "hola@nutreo.co", nota: "+15 años, 300+ formulaciones; enfoque B2B a fabricantes.", fuente: "https://nutreo.co" }
+    ]
+  },
+  {
     lote: 1, fecha: "25/12/2026",
     descartadas: [
       { empresa: "Sary", motivo: "Sin teléfono ni ciudad/planta verificable; contacto devolvió 404." },
