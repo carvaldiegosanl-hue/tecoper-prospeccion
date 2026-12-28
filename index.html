@@ -88,6 +88,40 @@
      { empresa, ciudad, producto, sitio, telefono, telefono2, nota, fuente } ] } */
 const LOTES = [
   {
+    lote: 3, fecha: "28/12/2026",
+    descartadas: [
+      { empresa: "Alimentos Cárnicos (Rica/Cunit)", motivo: "Filial de Grupo Nutresa." },
+      { empresa: "Tecnilac Willgo", motivo: "Fabrica maquinaria/equipos lácteos, no alimentos." },
+      { empresa: "Vidfruit (maquiladealimentos.com.co)", motivo: "Ya del lote 1." },
+      { empresa: "Koalimentos, Maquilamos, Plantino Snacks", motivo: "Ya del lote 1." },
+      { empresa: "Del Campo (Snacks de Colombia), Suplacol, Mandala Foods", motivo: "Ya del lote 2." },
+      { empresa: "El Forraje", motivo: "Alimento para animales." },
+      { empresa: "Asados Doña Rosa", motivo: "Restaurante con producción propia; no fabricante mediano." }
+    ],
+    empresas: [
+      { empresa: "Premezclas S.A.", ciudad: "Yumbo (Acopi), Valle del Cauca", producto: "Maquila/co-manufactura de alimentos (desde 1998)", sitio: "https://www.premezclas.com/", telefono: "(602) 665 7602", telefono2: "(602) 654 4611", nota: "Excelente fit: maquiladora pura.", fuente: "https://www.premezclas.com/" },
+      { empresa: "Drycol", ciudad: "Mosquera, Cundinamarca", producto: "Liofilizados, bebidas en polvo, maquila CO-MAN", sitio: "https://drycol.co/", telefono: "+57 310 208 3819", telefono2: "", nota: "Excelente fit: 2 plantas, +80 empleados, Empresa B, servicio de mezcla/molienda/empaque.", fuente: "https://drycol.co/" },
+      { empresa: "Natipan S.A.", ciudad: "Bello, Antioquia", producto: "Panadería industrial (panes, arepas, dulces)", sitio: "https://www.natipan.com/", telefono: "300 408 24 24", telefono2: "", nota: "400 colaboradores y 3 filiales: mediana grande con planta propia.", fuente: "https://www.natipan.com/" },
+      { empresa: "Ingealimentos", ciudad: "Cali, Valle del Cauca", producto: "Sazonadores, salsas, sabores para snacks", sitio: "https://www.ingealimentos.com/", telefono: "(602) 8853820", telefono2: "(602) 3087329 / WhatsApp 301 3329581", nota: "BPM/HACCP INVIMA desde 2004; fabricante de ingredientes/salsas.", fuente: "https://www.ingealimentos.com/sobre-nosotros/" },
+      { empresa: "Friogan S.A.", ciudad: "Bogotá (Dra. Gral.) + plantas Villavicencio, La Dorada, Corozal, Cúcuta", producto: "Beneficio y transformación de carne bovina", sitio: "https://friogan.com/", telefono: "PBX (1) 742 77 30", telefono2: "321 324 4672 (planta Villavicencio)", nota: "4 plantas, tamaño grande-mediano.", fuente: "https://friogan.com/" },
+      { empresa: "Frigorífico Guadalupe S.A.S. (Maestros FG)", ciudad: "Bogotá", producto: "Sacrificio bovino/porcino, central de carnes", sitio: "https://www.efege.com/", telefono: "(1) 710 4200", telefono2: "", nota: "Planta propia certificada.", fuente: "https://www.efege.com/contacto/" },
+      { empresa: "Frigotún S.A.S.", ciudad: "Pereira (Km 3 Vía Marsella), Risaralda", producto: "Frigorífico bovino/porcino", sitio: "https://frigotun.com/", telefono: "(606) 329 8000", telefono2: "310 315 9092 (serv. cliente)", nota: "Planta certificada FSSC 22000.", fuente: "https://frigotun.com/" },
+      { empresa: "Sésamo Industrias Alimenticias S.A.S.", ciudad: "Pereira, Risaralda", producto: "Panificación industrial", sitio: "https://www.indusesamo.com/", telefono: "(606) 344 8888", telefono2: "310 428 6752", nota: "Panificadora industrial.", fuente: "https://www.indusesamo.com/" },
+      { empresa: "El Zarzal S.A.", ciudad: "Medellín, Antioquia", producto: "Lácteos desde 1965 (quesos, yogurt, leche)", sitio: "https://elzarzal.com/", telefono: "PBX (604) 442 2020", telefono2: "WhatsApp 310 489 3322", nota: "+60 años, planta propia.", fuente: "https://elzarzal.com/sobre-nosotros/" },
+      { empresa: "Mapy S.A.", ciudad: "Manizales (Parque Ind. Juanchito), Caldas", producto: "Ingredientes/maquila de alimentos", sitio: "https://mapy.com.co/", telefono: "+57 (606) 879 36 90", telefono2: "", nota: "Industria con planta y línea de maquila.", fuente: "https://mapy.com.co/nosotros/" },
+      { empresa: "Peslac S.A.S.", ciudad: "Firavitoba, Boyacá", producto: "Lácteos (quesos, yogurt, arequipe industrial)", sitio: "https://peslac.co/", telefono: "(1) 530 7089", telefono2: "WhatsApp 310 412 4307", nota: "BPM, +40 años; planta principal + 4 bodegas.", fuente: "https://peslac.co/" },
+      { empresa: "Indunilo S.A.S. (Miramonte / Nutralac)", ciudad: "Bucaramanga, Santander", producto: "Leche en polvo y UHT", sitio: "https://www.indunilo.com/", telefono: "(607) 637 8805", telefono2: "317 719 2705", nota: "Única pulverizadora santandereana; infraestructura propia.", fuente: "https://www.indunilo.com/" },
+      { empresa: "Lácteos La Maporita", ciudad: "El Paujil, Caquetá (+ sede Cali)", producto: "Quesos con Denominación de Origen «Queso del Caquetá»", sitio: "https://lacteoslamaporita.com/", telefono: "313 455 5207", telefono2: "310 752 8724 / 313 495 4947", nota: "Fit medio: empresa familiar, tamaño pequeño-mediano; +20 años.", fuente: "https://lacteoslamaporita.com/" },
+      { empresa: "K-listo", ciudad: "Cali, Valle del Cauca", producto: "Congelados (empanadas, arepas, aborrajados), desde 1984", sitio: "https://k-listo.com/", telefono: "(2) 379 8225", telefono2: "379 8226 / 317 434 8584 (ventas inst.)", nota: "Fabricante con tienda propia.", fuente: "https://k-listo.com/nosotros/" },
+      { empresa: "Congelados Criss", ciudad: "Cali, Valle del Cauca", producto: "Frituras congeladas (patties, croquetas, marranitas)", sitio: "https://congeladoscriss.com/", telefono: "3268173", telefono2: "3827932", nota: "Fábrica + punto de venta.", fuente: "https://congeladoscriss.com/" },
+      { empresa: "Fábrica de Arepas Casablanca S.A.S. (Casa Blanca)", ciudad: "Bogotá", producto: "Arepas de maíz peto (desde 2010)", sitio: "https://arepascasablanca.com/", telefono: "(1) 476 0899", telefono2: "311 568 6901", nota: "Fábrica de arepas con maquinaria propia.", fuente: "https://arepascasablanca.com/quienes-somos/" },
+      { empresa: "Congelados Hechizo", ciudad: "Medellín (Calle 6 50 31), Antioquia", producto: "Empanadas, arepas, masas y salsas congeladas (desde 1993)", sitio: "https://congeladoshechizo.com/", telefono: "(604) 444 4769", telefono2: "301 226 5186", nota: "Fit medio: fabricante, pero vende también por tienda en línea.", fuente: "https://congeladoshechizo.com/quienes-somos/" },
+      { empresa: "Alimentos y Productos Gourmet S.A.S. (Mis Gourmet)", ciudad: "Medellín, Antioquia", producto: "Empanadas y pasabocas congelados para mayoreo", sitio: "https://alimentosyproductosgourmet.com/", telefono: "WhatsApp 318 349 3242", telefono2: "", nota: "Fit medio-bueno: fábrica en Medellín, canal mayorista.", fuente: "https://alimentosyproductosgourmet.com/" },
+      { empresa: "Productos Alimenticios San Isidro S.A.S.", ciudad: "Mosquera, Cundinamarca", producto: "Panadería/pastelería industrial (PAE, grandes superficies)", sitio: "https://www.sanisidrosas.com.co/", telefono: "WhatsApp 300 157 3733", telefono2: "", nota: "Fit medio: planta ampliada (desde 2014), sin línea fija publicada.", fuente: "https://www.sanisidrosas.com.co/nosotros/" },
+      { empresa: "Punto Caliente", ciudad: "Medellín, Antioquia", producto: "Panadería/pastelería y congelados con planta (desde 2000)", sitio: "https://puntocaliente.com.co/", telefono: "311 384 7585", telefono2: "", nota: "Alerta: cadena con 33 puntos de venta propios, no solo fábrica.", fuente: "https://puntocaliente.com.co/" }
+    ]
+  },
+  {
     lote: 2, fecha: "26/12/2026",
     descartadas: [
       { empresa: "Vidfruit (maquiladealimentos.com.co)", motivo: "Ya excluida en el lote 1." },
