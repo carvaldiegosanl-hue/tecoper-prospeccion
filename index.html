@@ -88,6 +88,43 @@
      { empresa, ciudad, producto, sitio, telefono, telefono2, nota, fuente } ] } */
 const LOTES = [
   {
+    lote: 4, fecha: "29/12/2026",
+    descartadas: [
+      { empresa: "Orfel", motivo: "Fabrica plantas, no alimento." },
+      { empresa: "Dispropan Caribe", motivo: "Distribuidor de materias primas." },
+      { empresa: "Natucol", motivo: "Importador." },
+      { empresa: "Jacobsen / CIMPA", motivo: "Proveedores, no fabricantes de alimentos." },
+      { empresa: "Triguisar", motivo: "Tamaño/grupo grande." },
+      { empresa: "Compañía Galletas Noel", motivo: "Grupo grande." },
+      { empresa: "P.A.N. / Empresas Polar", motivo: "Grupo grande." },
+      { empresa: "Europastry", motivo: "Multinacional." },
+      { empresa: "Meals (Nutresa)", motivo: "Filial de Nutresa." },
+      { empresa: "Alpina", motivo: "Grupo grande." }
+    ],
+    empresas: [
+      { empresa: "Carnes Frías Extra S.A.S.", ciudad: "Medellín (Cra. 29 #45-20), Antioquia", producto: "Carnes frías, maquila", sitio: "https://carnesfriasextra.com/portal/inicio", telefono: "604 4481133", telefono2: "WA 315 5925122", nota: "Maquila + marca propia.", fuente: "https://carnesfriasextra.com/portal/inicio" },
+      { empresa: "Coalica S.A.S. (La Vasqueza)", ciudad: "Rionegro, Antioquia", producto: "Embutidos madurados", sitio: "https://lavasqueza.com/coalica", telefono: "(57) 6045361356", telefono2: "WA 3053431850", nota: "Canal HORECA/retail.", fuente: "https://lavasqueza.com/coalica" },
+      { empresa: "Productos Petisco", ciudad: "Santa Rosa de Osos + Medellín, Antioquia", producto: "Embutidos frescos/precocidos", sitio: "https://productospetisco.com/", telefono: "311 360 54 30", telefono2: "", nota: "Empresa familiar desde 2002.", fuente: "https://productospetisco.com/" },
+      { empresa: "Alimentos CHOP S.A.S.", ciudad: "Bogotá (dirección no aclarada en el sitio)", producto: "Chorizos, salchichas, madurados", sitio: "https://alimentoschop.com/", telefono: "+57 301 3503332", telefono2: "", nota: "Venta mayorista. Ciudad por confirmar.", fuente: "https://alimentoschop.com/contacto/" },
+      { empresa: "Colpagro S.A.S.", ciudad: "Sabaneta, Antioquia (Cl. 60 sur 43A-48)", producto: "Embutidos, maquila", sitio: "https://colpagro.com/", telefono: "+57 301 486 1783", telefono2: "", nota: "Maquila + marca propia.", fuente: "https://colpagro.com/" },
+      { empresa: "Aromas y Sabores Buena Vida", ciudad: "Suesca, Cundinamarca", producto: "Mermeladas/salsas B2B, maquila", sitio: "https://lrbuenavida.com/", telefono: "No encontrado (solo WhatsApp)", telefono2: "WA +57 312 447 8437", nota: "Planta propia, clientes hoteles/aerolíneas.", fuente: "https://lrbuenavida.com/" },
+      { empresa: "Inversiones Salsifrutas S.A.S.", ciudad: "Facatativá, Cundinamarca (Cra. 4 #2-05)", producto: "Mermeladas/salsas artesanales", sitio: "https://salsifrutas.com/", telefono: "(+57) 311 500 0472", telefono2: "", nota: "Desde 2015.", fuente: "https://salsifrutas.com/" },
+      { empresa: "Cecilia Payán / Dulces del Valle", ciudad: "Guadalajara de Buga, Valle del Cauca", producto: "Dulces de leche/fruta, arequipe", sitio: "https://dulcesdelvalle.com/", telefono: "+(57) 320 393 4952", telefono2: "WA +(57) 310 895 5215", nota: "~120 colaboradores.", fuente: "https://dulcesdelvalle.com/" },
+      { empresa: "Artesanos Cream", ciudad: "Antioquia (dirección no publicada)", producto: "Maquila de helados artesanales", sitio: "https://artesanoscream.com/", telefono: "No encontrado (solo WhatsApp)", telefono2: "WA +57 321 852 5580", nota: "Maquila pura de helados («fabricamos tu marca»). Dirección por confirmar.", fuente: "https://artesanoscream.com" },
+      { empresa: "Helados Colombia S.A.S.", ciudad: "Barranquilla (Calle 40 #35-23), Atlántico", producto: "Helados, paletas", sitio: "https://heladoscolombia.com/", telefono: "605 322 5009", telefono2: "WA 318 285 1821", nota: "Planta propia +40 años, 4 sedes.", fuente: "https://heladoscolombia.com" },
+      { empresa: "Kapiro", ciudad: "Bogotá (Cra. 56 #79-55)", producto: "Cereales, granolas, sobrecopas", sitio: "https://kapiro.co/", telefono: "301 126 6855", telefono2: "ventas@kapiro.co", nota: "Maquila para marcas/retail con línea comercial activa.", fuente: "https://kapiro.co/contacto/" },
+      { empresa: "Nutramerican Pharma", ciudad: "Yumbo, Valle del Cauca (Cl. 15 #22-207)", producto: "Proteínas/alimentos en polvo", sitio: "https://nutramerican.com/", telefono: "(602) 4850558", telefono2: "301 3422308", nota: "Planta propia FSSC 22000, 26 años.", fuente: "https://nutramerican.com/contacto" },
+      { empresa: "Karmen Foods S.A.S. (Kokoriko, Kerriko, Klik, Komayá)", ciudad: "Madrid, Cundinamarca (Vereda El Corzo)", producto: "Apanados congelados", sitio: "https://karmenfoods.com/", telefono: "(601) 8256808", telefono2: "servicioalcliente@karmenfoods.com", nota: "Maquila + marcas propias, HACCP.", fuente: "https://karmenfoods.com" },
+      { empresa: "INDES S.A.S. (BioDiet, Zia Rosa, Grumman)", ciudad: "Bogotá (Calle 65A #93-28)", producto: "Maquila y envase de alimentos", sitio: "https://indes.com.co/", telefono: "(601) 2230612", telefono2: "315 8913696 / 315 4156108 (el sitio lista 2 celulares sin indicar el principal)", nota: "Maquila 40+ años.", fuente: "https://indes.com.co/pages/contacto" },
+      { empresa: "Industria de Alimentos Gransoli", ciudad: "Manizales (P.I. Juanchito Terraza 6), Caldas", producto: "Arepas, maquila", sitio: "https://gransoli.com/", telefono: "321 639 2895", telefono2: "324 552 0533", nota: "Maquila para supermercados, +100 empleados.", fuente: "https://gransoli.com" },
+      { empresa: "Quesos La Florida S.A.S.", ciudad: "Puerto Rico, Caquetá (planta)", producto: "Quesos", sitio: "https://quesoslaflorida.com/", telefono: "PBX +57 602 487 8888 op. 7", telefono2: "WA/Móvil +57 310 2040983", nota: "Planta + CEDI Cali.", fuente: "https://quesoslaflorida.com/contacto/" },
+      { empresa: "Pastry Chef", ciudad: "No encontrado (el sitio no publica dirección)", producto: "Panadería/hojaldre congelado", sitio: "https://pastrychef.com.co/", telefono: "No encontrado (solo WhatsApp)", telefono2: "WA +57 300 849 2617", nota: "Planta 1.300 m², +100 personas, clientes HORECA. Dirección por confirmar.", fuente: "https://pastrychef.com.co" },
+      { empresa: "El Robledal", ciudad: "Tinjacá, Boyacá (Vereda Sta. Bárbara)", producto: "Mermeladas, encurtidos, almíbares", sitio: "https://elrobledal.co/", telefono: "(+57) 310 226 5299", telefono2: "", nota: "Planta propia, venta también por tienda.", fuente: "https://elrobledal.co" },
+      { empresa: "Molinos del Atlántico (La Nieve)", ciudad: "Barranquilla (Vía 40 #62-174), Atlántico", producto: "Harinas, pastas", sitio: "https://molinosdelatlantico.com/", telefono: "318 643 8172", telefono2: "317 643 1147 · Sedes Medellín (315 722 2251), Bogotá, Bucaramanga", nota: "Molino con sedes en 4 ciudades.", fuente: "https://molinosdelatlantico.com/contacto/" },
+      { empresa: "Casta Gourmet", ciudad: "Mosquera, Cundinamarca (Av. Troncal de Occidente #18-76)", producto: "Condimentos, especias, food service", sitio: "https://castagourmet.com/", telefono: "60(1)8941864", telefono2: "castagourmet@gmail.com", nota: "HACCP + sello FDA, maquila B2B.", fuente: "https://castagourmet.com" }
+    ]
+  },
+  {
     lote: 3, fecha: "28/12/2026",
     descartadas: [
       { empresa: "Alimentos Cárnicos (Rica/Cunit)", motivo: "Filial de Grupo Nutresa." },
