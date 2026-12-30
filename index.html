@@ -88,6 +88,43 @@
      { empresa, ciudad, producto, sitio, telefono, telefono2, nota, fuente } ] } */
 const LOTES = [
   {
+    lote: 5, fecha: "30/12/2026",
+    descartadas: [
+      { empresa: "San Jorge", motivo: "Pertenece a Levapan, grupo grande." },
+      { empresa: "Delichicks / Distraves", motivo: "+2.000 empleados y 44 tiendas: demasiado grande." },
+      { empresa: "Momentos Friko / Alimentos Friko", motivo: "Grupo BIOS, grupo grande." },
+      { empresa: "Frigogher", motivo: "Importadora/distribuidora; planta no confirmada en 2 intentos." },
+      { empresa: "Fresmar", motivo: "Distribuidor puro." },
+      { empresa: "Lácteos Pasco", motivo: "Planta propia no confirmada en su sitio." },
+      { empresa: "Ajicor", motivo: "Sin teléfono ni ciudad tras 2 intentos (contacto = 404)." },
+      { empresa: "Picantos", motivo: "Escala artesanal/cultivo propio." },
+      { empresa: "Olivanto", motivo: "Agroturismo, no industrial." },
+      { empresa: "Al Fresco / Frigorífico de la Costa", motivo: "No verificable en esta pasada." }
+    ],
+    empresas: [
+      { empresa: "Alimentos Estilo Gourmet S.A.S. (Estilo Gourmet, Pepita, Casachica)", ciudad: "Itagüí, Antioquia", producto: "Frutas/vegetales en conserva y salsas; maquila y marca privada (FDA)", sitio: "https://estilogourmet.co/", telefono: "+57 (4) 448 4843", telefono2: "", nota: "⭐ Maquila, planta nueva 2016, +30 años, exporta.", fuente: "https://estilogourmet.co/quienes-somos/" },
+      { empresa: "La Soberana (Arepapapa)", ciudad: "Itagüí, Antioquia", producto: "Alimentos procesados no perecederos, maquilas/private label", sitio: "https://soberana.com.co/", telefono: "+(57) 604 444 3918", telefono2: "WA 317 544 7515", nota: "⭐ Maquila, +40 años, sede y planta en Itagüí.", fuente: "https://soberana.com.co/corporativo/" },
+      { empresa: "Hiplantro S.A.S. (La Teresita, Bamby)", ciudad: "Itagüí, Antioquia", producto: "Tés e infusiones, maquila de marcas privadas", sitio: "https://hiplantros.com/", telefono: "604 296 4590", telefono2: "", nota: "⭐ Maquila, +30 años; fabrica las infusiones de los principales supermercados.", fuente: "https://hiplantros.com" },
+      { empresa: "Orquídea Infusiones", ciudad: "Bogotá", producto: "Tés, infusiones y panela; fábrica propia y maquila", sitio: "https://orquideainfusiones.com/", telefono: "(601) 451 3380", telefono2: "WA 313 204 0539", nota: "Maquila, desde 1983; «producimos en nuestra propia fábrica en Bogotá».", fuente: "https://orquideainfusiones.com" },
+      { empresa: "Pasta Artesanale GLG S.A.S. (Il Castello)", ciudad: "Sabaneta, Antioquia", producto: "Pasta seca al huevo, raviolis congelados y bases para pizza", sitio: "https://ilcastellopasta.com/", telefono: "(604) 322 6616", telefono2: "WA 318 586 4047", nota: "Fábrica propia (Bodega La Regional, Sabaneta), desde 1983.", fuente: "https://ilcastellopasta.com" },
+      { empresa: "Panificadora Produpan S.A.S.", ciudad: "Medellín (Calle 79B #65-351), Antioquia", producto: "Panificación industrial (panes y productos de panadería)", sitio: "https://produpan.co/", telefono: "(604) 448 1550", telefono2: "320 686 3475", nota: "Mediana. Ciudad y teléfono confirmados en su página de contacto vía Google.", fuente: "https://produpan.co/contacto/" },
+      { empresa: "Planeta Pollo S.A.S.", ciudad: "Itagüí, Antioquia", producto: "Pollo procesado y marinado para HORECA", sitio: "https://planetapollo.com.co/", telefono: "WA/Tel 311 248 0039", telefono2: "", nota: "Planta propia en Itagüí, BPM + INVIMA RSA-0015688-2021, cadena de frío.", fuente: "https://planetapollo.com.co" },
+      { empresa: "Sanartte Labs", ciudad: "Bogotá (Transversal 22A #59-26)", producto: "Maquila y desarrollo de alimentos con tu marca", sitio: "https://sanarttelabs.com/", telefono: "311 430 4143", telefono2: "", nota: "Maquila con planta en Bogotá.", fuente: "https://sanarttelabs.com" },
+      { empresa: "Conservas La Ocañera S.A.S.", ciudad: "Ocaña, Norte de Santander", producto: "Encurtidos, cebollitas, frutas en almíbar, arequipes", sitio: "https://conservaslaocanera.com/", telefono: "315 242 4221", telefono2: "WhatsApp 315 242 4221", nota: "Planta propia + INVIMA; empresa familiar desde 2005 (posiblemente pequeña).", fuente: "https://conservaslaocanera.com/contacto/" },
+      { empresa: "Industrias La Coruña S.A.S.", ciudad: "Bogotá (Celta Trade Park, Autopista Medellín Km 7)", producto: "Aceitunas, encurtidos, conservas y salsas (importa y envasa)", sitio: "https://industriaslacoruna.com/", telefono: "(601) 898 5364", telefono2: "", nota: "Planta/bodega propia; alerta parcial: importa y envasa.", fuente: "https://industriaslacoruna.com" },
+      { empresa: "Conservas Gran Unión", ciudad: "Bogotá", producto: "Conservas: aceitunas, pepinillos, enlatados, syrup", sitio: "https://granunion.com/", telefono: "+57 601 552 8270", telefono2: "", nota: "47–48 años (desde 1977), fabrica para marcas privadas.", fuente: "https://granunion.com/contactenos/" },
+      { empresa: "Hugo Restrepo & Cía S.A.S.", ciudad: "Yumbo, Valle del Cauca", producto: "Pasta de ají y ají deshidratado para industria alimentaria", sitio: "https://hugorestrepo.com/", telefono: "+57 (318) 367 0203", telefono2: "", nota: "Planta desde 1976 (50 años), exporta a EE.UU./Europa.", fuente: "https://hugorestrepo.com" },
+      { empresa: "Ajibasco", ciudad: "Cartagena de Indias, Bolívar", producto: "Salsa de ají picante (familia Díaz, +60 años)", sitio: "https://ajibasco.com/", telefono: "+57 318 878 1816", telefono2: "", nota: "Fabricante tradicional; tamaño de planta no publicado.", fuente: "https://ajibasco.com" },
+      { empresa: "Tostacafé", ciudad: "Bogotá (Autopista Medellín – Calle 80 Km 7)", producto: "Café tostado y molido, manufactura y distribución", sitio: "https://tostacafe.com/", telefono: "No encontrado (solo WhatsApp)", telefono2: "WA 315 326 5644", nota: "+50 años en alimentos; fijo no publicado.", fuente: "https://tostacafe.com" },
+      { empresa: "CasaLuker S.A.", ciudad: "Bogotá (planta Calle 13 #68-98) y Manizales", producto: "Chocolate/cocoa y café tostado y molido", sitio: "https://casaluker.com/", telefono: "(601) 447 3700 PBX", telefono2: "Manizales (606) 887 9510", nota: "Familiares desde 1906; mediana, no incluida en los grupos excluidos.", fuente: "https://casaluker.com" },
+      { empresa: "Zörba Lácteos", ciudad: "San Antonio del Tequendama, Cundinamarca", producto: "Lácteos premium (yogures, quesos)", sitio: "https://zorbalacteos.com/", telefono: "(1) 667 7422", telefono2: "01 8000 1128 78", nota: "Planta propia (Hacienda Chicamocha), puntos propios en 8 ciudades.", fuente: "https://zorbalacteos.com" },
+      { empresa: "Lactolife S.A.S.", ciudad: "Tocancipá, Cundinamarca", producto: "Quesos frescos y madurados, mozzarella, yogurt, mantequilla", sitio: "https://lactolife.com/", telefono: "WA 317 639 0472", telefono2: "", nota: "Planta propia, +20 años, técnicas europeas.", fuente: "https://lactolife.com/nosotros/" },
+      { empresa: "Alfapez S.A.S.", ciudad: "Planta: Km 12 vía Hobo–Yaguará; oficina Neiva (Huila)", producto: "Tilapia y pescado procesado/congelado", sitio: "https://alfapez.com/", telefono: "320 725 1369", telefono2: "312 635 2378", nota: "Planta propia con dirección publicada, 14+ años.", fuente: "https://alfapez.com" },
+      { empresa: "Apromiel", ciudad: "Planeta Rica, Córdoba", producto: "Miel de abeja envasada y productos apícolas", sitio: "https://apromiel.com/", telefono: "+57 (320) 521 9617", telefono2: "WA 320 521 7222", nota: "Planta de extracción y envasado en zona rural de Planeta Rica.", fuente: "https://apromiel.com/contacto/" },
+      { empresa: "Vegeta Foods de Colombia", ciudad: "Bogotá", producto: "Embutidos y alimentos de proteína vegetal", sitio: "https://vegetafoodcol.com/", telefono: "(1) 789 2581", telefono2: "315 628 9866 / 312 587 0008", nota: "Planta en Bogotá, desde 1994, INVIMA RSA-001413-2016.", fuente: "https://vegetafoodcol.com/about-us/" }
+    ]
+  },
+  {
     lote: 4, fecha: "29/12/2026",
     descartadas: [
       { empresa: "Orfel", motivo: "Fabrica plantas, no alimento." },
